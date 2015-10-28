@@ -1,37 +1,37 @@
-### Support - File Import   
+### File Import   
 `Version` 8.10 + 
 
 `Usage` The Support File Import report will return the pending service task logs for the File Import Task and provide the next Run Time.
 
-### Support -  Log Collection 
+### Log Collection 
 `Version` 8.10 + 
 
 `Usage` This report has been found useful on Version 8.10 when file Import Tasks were Queued up.  
 
 `Comments` The Support Log Collection report will return the pending service task logs for the Biometric Log Collection Task and provide the next Run Time.
 
-### Support -  Notification
+### Notification
 `Version` 8.10 + 
 
 `Usage` This report has been found useful on Version 8.10 when the service created a backlog of Log Collection Tasks.
 
 `Comments` The Support Notification report will return the pending service task logs for the Notification Task and provide the next Run Time.
 
-### Support -  Record Sync
+### Record Sync
 `Version` 8.10 + 
 
 `Usage` This report has been found useful on Version 8.10 when the Email Errors Task was pushing the Notification Task out and preventing it from running.
 
 `Comments` The Support Record Sync report will return the pending service task logs for the Record Sync Task and provide the next Run Time.
 
-### Support - Service Task Log
+### Service Task Log
 `Version` 8.10 + 
 
 `Usage` This report has been found useful on Version 8.10 when the service created a backlog of  Record Sync Tasks.
 
 `Comments` The Support  Service Task Log Report will return the Details of a single Service Task Log by ID.
 
-### Support - Terminal Errors
+### Terminal Errors
 `Version` 8.10 + 
 
 `Usage` This report has been found useful on Version 8.10 to work out why a task has been failing.
@@ -64,7 +64,7 @@
 
 `Comments` This Support File Import Error Details report will return all the errors encountered during a file or payroll import for a given task ID. 
 
-###  Support - Rebuild Terminal 
+### Rebuild Terminal 
 `Version` 8.10 + , Not required from 8.10.0.2 +
 
 `Usage` The Support - Rebuild Terminal report will run the logic which should happen when the Rebuild Button is clicked within the client - their is a current bug within 8.12, please use this report instead.  
